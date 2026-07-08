@@ -1,0 +1,6 @@
+Output/Song025.mp3
+*.mp3
+Output/songs.csv
+Output/metadata.json
+bin/Debug/net8.0/Output/songs.csv
+bin/Debug/net8.0/Output/metadata.json
