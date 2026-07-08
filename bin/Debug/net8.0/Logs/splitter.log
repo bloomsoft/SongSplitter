@@ -1,0 +1,575 @@
+2026-07-08 20:08:22.756 +05:00 [INF] Starting album split process for: 
+2026-07-08 20:08:22.811 +05:00 [FTL] An unhandled exception occurred.
+System.ArgumentException: Input file path cannot be empty. (Parameter 'filePath')
+   at Mp3SongSplitter.Helpers.FileHelper.ValidateInputFile(String filePath) in E:\SongSplitter\Helpers\FileHelper.cs:line 21
+   at Mp3SongSplitter.Services.SongSplitService.SplitAlbumAsync(CancellationToken cancellationToken) in E:\SongSplitter\Services\SongSplitService.cs:line 51
+   at Mp3SongSplitter.Program.Main(String[] args) in E:\SongSplitter\Program.cs:line 68
+2026-07-08 20:09:45.300 +05:00 [INF] Starting album split process for: 
+2026-07-08 20:09:45.367 +05:00 [FTL] An unhandled exception occurred.
+System.ArgumentException: Input file path cannot be empty. (Parameter 'filePath')
+   at Mp3SongSplitter.Helpers.FileHelper.ValidateInputFile(String filePath) in E:\SongSplitter\Helpers\FileHelper.cs:line 21
+   at Mp3SongSplitter.Services.SongSplitService.SplitAlbumAsync(CancellationToken cancellationToken) in E:\SongSplitter\Services\SongSplitService.cs:line 51
+   at Mp3SongSplitter.Program.Main(String[] args) in E:\SongSplitter\Program.cs:line 68
+2026-07-08 20:10:05.728 +05:00 [INF] Starting album split process for: 
+2026-07-08 20:10:05.794 +05:00 [FTL] An unhandled exception occurred.
+System.ArgumentException: Input file path cannot be empty. (Parameter 'filePath')
+   at Mp3SongSplitter.Helpers.FileHelper.ValidateInputFile(String filePath) in E:\SongSplitter\Helpers\FileHelper.cs:line 21
+   at Mp3SongSplitter.Services.SongSplitService.SplitAlbumAsync(CancellationToken cancellationToken) in E:\SongSplitter\Services\SongSplitService.cs:line 51
+   at Mp3SongSplitter.Program.Main(String[] args) in E:\SongSplitter\Program.cs:line 68
+2026-07-08 20:12:10.939 +05:00 [INF] Starting album split process for: Input\Album.mp3
+2026-07-08 20:12:10.996 +05:00 [ERR] File not found error during execution.
+System.IO.FileNotFoundException: Input file not found: Input\Album.mp3
+   at Mp3SongSplitter.Helpers.FileHelper.ValidateInputFile(String filePath) in E:\SongSplitter\Helpers\FileHelper.cs:line 26
+   at Mp3SongSplitter.Services.SongSplitService.SplitAlbumAsync(CancellationToken cancellationToken) in E:\SongSplitter\Services\SongSplitService.cs:line 51
+   at Mp3SongSplitter.Program.Main(String[] args) in E:\SongSplitter\Program.cs:line 68
+2026-07-08 20:12:43.932 +05:00 [INF] Starting album split process for: Input\Album.mp3
+2026-07-08 20:12:43.986 +05:00 [ERR] File not found error during execution.
+System.IO.FileNotFoundException: Input file not found: Input\Album.mp3
+   at Mp3SongSplitter.Helpers.FileHelper.ValidateInputFile(String filePath) in E:\SongSplitter\Helpers\FileHelper.cs:line 26
+   at Mp3SongSplitter.Services.SongSplitService.SplitAlbumAsync(CancellationToken cancellationToken) in E:\SongSplitter\Services\SongSplitService.cs:line 51
+   at Mp3SongSplitter.Program.Main(String[] args) in E:\SongSplitter\Program.cs:line 68
+2026-07-08 20:13:47.840 +05:00 [INF] Starting album split process for: E:\SongSplitter\Input\Album.mp3
+2026-07-08 20:13:47.910 +05:00 [INF] Running silence detection: E:\FFmpeg\bin\ffmpeg.exe -i "E:\SongSplitter\Input\Album.mp3" -af silencedetect=noise=-35dB:d=2 -f null -
+2026-07-08 20:13:58.006 +05:00 [INF] Silence detection parsed 2 silence intervals.
+2026-07-08 20:13:58.063 +05:00 [INF] Calculated 2 song segments.
+2026-07-08 20:13:58.065 +05:00 [INF] Splitting Song 1: 0 - 5820.909062 -> Output\Song001.mp3
+2026-07-08 20:13:58.066 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:00:00.000 -t 01:37:00.909 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song001.mp3"
+2026-07-08 20:13:58.997 +05:00 [INF] Completed splitting Song 1 in 932ms
+2026-07-08 20:13:58.998 +05:00 [INF] Splitting Song 2: 5823.453771 - 7810.761208 -> Output\Song002.mp3
+2026-07-08 20:13:58.998 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:37:03.453 -t 00:33:07.307 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song002.mp3"
+2026-07-08 20:13:59.543 +05:00 [INF] Completed splitting Song 2 in 545ms
+2026-07-08 20:13:59.545 +05:00 [INF] Generating metadata files at Output\metadata.json and Output\songs.csv
+2026-07-08 20:13:59.614 +05:00 [INF] Album split successfully finished in "00:00:11.7859628".
+2026-07-08 20:19:01.329 +05:00 [INF] Starting album split process for: E:\SongSplitter\Input\Album.mp3
+2026-07-08 20:19:01.455 +05:00 [INF] Running silence detection: E:\FFmpeg\bin\ffmpeg.exe -i "E:\SongSplitter\Input\Album.mp3" -af silencedetect=noise=-25dB:d=2 -f null -
+2026-07-08 20:19:11.512 +05:00 [INF] Silence detection parsed 9 silence intervals.
+2026-07-08 20:19:11.572 +05:00 [INF] Calculated 9 song segments.
+2026-07-08 20:19:11.573 +05:00 [INF] Splitting Song 1: 0 - 436.284458 -> Output\Song001.mp3
+2026-07-08 20:19:11.575 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:00:00.000 -t 00:07:16.284 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song001.mp3"
+2026-07-08 20:19:11.690 +05:00 [INF] Completed splitting Song 1 in 116ms
+2026-07-08 20:19:11.692 +05:00 [INF] Splitting Song 2: 438.965125 - 1279.357521 -> Output\Song002.mp3
+2026-07-08 20:19:11.692 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:07:18.965 -t 00:14:00.392 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song002.mp3"
+2026-07-08 20:19:11.873 +05:00 [INF] Completed splitting Song 2 in 181ms
+2026-07-08 20:19:11.874 +05:00 [INF] Splitting Song 3: 1281.511375 - 1967.222167 -> Output\Song003.mp3
+2026-07-08 20:19:11.874 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:21:21.511 -t 00:11:25.710 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song003.mp3"
+2026-07-08 20:19:12.073 +05:00 [INF] Completed splitting Song 3 in 198ms
+2026-07-08 20:19:12.074 +05:00 [INF] Splitting Song 4: 1969.394583 - 2606.909729 -> Output\Song004.mp3
+2026-07-08 20:19:12.074 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:32:49.394 -t 00:10:37.515 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song004.mp3"
+2026-07-08 20:19:12.294 +05:00 [INF] Completed splitting Song 4 in 220ms
+2026-07-08 20:19:12.295 +05:00 [INF] Splitting Song 5: 2608.979521 - 4101.133479 -> Output\Song005.mp3
+2026-07-08 20:19:12.295 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:43:28.979 -t 00:24:52.153 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song005.mp3"
+2026-07-08 20:19:12.664 +05:00 [INF] Completed splitting Song 5 in 369ms
+2026-07-08 20:19:12.665 +05:00 [INF] Splitting Song 6: 4103.591667 - 4467.684979 -> Output\Song006.mp3
+2026-07-08 20:19:12.665 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:08:23.591 -t 00:06:04.093 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song006.mp3"
+2026-07-08 20:19:12.921 +05:00 [INF] Completed splitting Song 6 in 256ms
+2026-07-08 20:19:12.922 +05:00 [INF] Splitting Song 7: 4470.069146 - 5019.517271 -> Output\Song007.mp3
+2026-07-08 20:19:12.922 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:14:30.069 -t 00:09:09.448 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song007.mp3"
+2026-07-08 20:19:13.225 +05:00 [INF] Completed splitting Song 7 in 302ms
+2026-07-08 20:19:13.225 +05:00 [INF] Splitting Song 8: 5021.769438 - 5819.992125 -> Output\Song008.mp3
+2026-07-08 20:19:13.225 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:23:41.769 -t 00:13:18.222 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song008.mp3"
+2026-07-08 20:19:13.562 +05:00 [INF] Completed splitting Song 8 in 336ms
+2026-07-08 20:19:13.563 +05:00 [INF] Splitting Song 9: 5823.453812 - 7810.110104 -> Output\Song009.mp3
+2026-07-08 20:19:13.563 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:37:03.453 -t 00:33:06.656 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song009.mp3"
+2026-07-08 20:19:14.119 +05:00 [INF] Completed splitting Song 9 in 556ms
+2026-07-08 20:19:14.121 +05:00 [INF] Generating metadata files at Output\metadata.json and Output\songs.csv
+2026-07-08 20:19:14.202 +05:00 [INF] Album split successfully finished in "00:00:12.9089320".
+2026-07-08 20:26:05.710 +05:00 [INF] Starting album split process for: E:\SongSplitter\Input\Album.mp3
+2026-07-08 20:26:05.808 +05:00 [WRN] FFmpeg is not available or failed to execute. Path: C:\FFmpeg\bin\ffmpeg.exe
+System.ComponentModel.Win32Exception (2): An error occurred trying to start process 'C:\FFmpeg\bin\ffmpeg.exe' with working directory 'E:\SongSplitter\bin\Debug\net8.0'. The system cannot find the file specified.
+   at System.Diagnostics.Process.StartWithCreateProcess(ProcessStartInfo startInfo)
+   at Mp3SongSplitter.Helpers.ProcessHelper.RunProcessAsync(String fileName, String arguments, CancellationToken cancellationToken) in E:\SongSplitter\Helpers\ProcessHelper.cs:line 69
+   at Mp3SongSplitter.Services.FFmpegService.IsFFmpegAvailableAsync(CancellationToken cancellationToken) in E:\SongSplitter\Services\FFmpegService.cs:line 37
+2026-07-08 20:26:05.876 +05:00 [ERR] FFmpeg executable not found or not working at configured path: 'C:\FFmpeg\bin\ffmpeg.exe'. Ensure FFmpeg is installed and the path is correct.
+2026-07-08 20:26:05.912 +05:00 [ERR] File not found error during execution.
+System.IO.FileNotFoundException: FFmpeg executable not found or not working at configured path: 'C:\FFmpeg\bin\ffmpeg.exe'. Ensure FFmpeg is installed and the path is correct.
+   at Mp3SongSplitter.Services.SongSplitService.SplitAlbumAsync(CancellationToken cancellationToken) in E:\SongSplitter\Services\SongSplitService.cs:line 58
+   at Mp3SongSplitter.Program.Main(String[] args) in E:\SongSplitter\Program.cs:line 71
+2026-07-08 20:26:17.391 +05:00 [INF] Starting album split process for: E:\SongSplitter\Input\Album.mp3
+2026-07-08 20:26:17.498 +05:00 [INF] Running silence detection: E:\FFmpeg\bin\ffmpeg.exe -i "E:\SongSplitter\Input\Album.mp3" -af silencedetect=noise=-25dB:d=1.5 -f null -
+2026-07-08 20:26:27.419 +05:00 [INF] Silence detection parsed 18 silence intervals.
+2026-07-08 20:26:27.478 +05:00 [INF] Calculated 18 song segments.
+2026-07-08 20:26:27.480 +05:00 [INF] Splitting Song 1: 0 - 436.284458 -> Output\Song001.mp3
+2026-07-08 20:26:27.481 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:00:00.000 -t 00:07:16.284 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song001.mp3"
+2026-07-08 20:26:27.590 +05:00 [INF] Completed splitting Song 1 in 110ms
+2026-07-08 20:26:27.591 +05:00 [INF] Splitting Song 2: 438.965125 - 1279.357521 -> Output\Song002.mp3
+2026-07-08 20:26:27.591 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:07:18.965 -t 00:14:00.392 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song002.mp3"
+2026-07-08 20:26:27.776 +05:00 [INF] Completed splitting Song 2 in 184ms
+2026-07-08 20:26:27.776 +05:00 [INF] Splitting Song 3: 1281.511375 - 1967.222167 -> Output\Song003.mp3
+2026-07-08 20:26:27.776 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:21:21.511 -t 00:11:25.710 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song003.mp3"
+2026-07-08 20:26:27.977 +05:00 [INF] Completed splitting Song 3 in 200ms
+2026-07-08 20:26:27.978 +05:00 [INF] Splitting Song 4: 1969.394583 - 2606.909729 -> Output\Song004.mp3
+2026-07-08 20:26:27.978 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:32:49.394 -t 00:10:37.515 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song004.mp3"
+2026-07-08 20:26:28.190 +05:00 [INF] Completed splitting Song 4 in 212ms
+2026-07-08 20:26:28.191 +05:00 [INF] Splitting Song 5: 2608.979521 - 2623.9595 -> Output\Song005.mp3
+2026-07-08 20:26:28.191 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:43:28.979 -t 00:00:14.979 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song005.mp3"
+2026-07-08 20:26:28.342 +05:00 [INF] Completed splitting Song 5 in 151ms
+2026-07-08 20:26:28.343 +05:00 [INF] Splitting Song 6: 2625.868896 - 3418.170646 -> Output\Song006.mp3
+2026-07-08 20:26:28.343 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:43:45.868 -t 00:13:12.301 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song006.mp3"
+2026-07-08 20:26:28.598 +05:00 [INF] Completed splitting Song 6 in 255ms
+2026-07-08 20:26:28.599 +05:00 [INF] Splitting Song 7: 3419.748729 - 3767.598312 -> Output\Song007.mp3
+2026-07-08 20:26:28.599 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:56:59.748 -t 00:05:47.849 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song007.mp3"
+2026-07-08 20:26:28.824 +05:00 [INF] Completed splitting Song 7 in 224ms
+2026-07-08 20:26:28.824 +05:00 [INF] Splitting Song 8: 3769.189812 - 4101.133479 -> Output\Song008.mp3
+2026-07-08 20:26:28.824 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:02:49.189 -t 00:05:31.943 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song008.mp3"
+2026-07-08 20:26:29.058 +05:00 [INF] Completed splitting Song 8 in 233ms
+2026-07-08 20:26:29.059 +05:00 [INF] Splitting Song 9: 4103.591667 - 4465.672375 -> Output\Song009.mp3
+2026-07-08 20:26:29.059 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:08:23.591 -t 00:06:02.080 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song009.mp3"
+2026-07-08 20:26:29.310 +05:00 [INF] Completed splitting Song 9 in 251ms
+2026-07-08 20:26:29.311 +05:00 [INF] Splitting Song 10: 4467.624854 - 4467.684979 -> Output\Song010.mp3
+2026-07-08 20:26:29.311 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:14:27.624 -t 00:00:00.060 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song010.mp3"
+2026-07-08 20:26:29.528 +05:00 [INF] Completed splitting Song 10 in 217ms
+2026-07-08 20:26:29.529 +05:00 [INF] Splitting Song 11: 4470.069146 - 4985.390021 -> Output\Song011.mp3
+2026-07-08 20:26:29.529 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:14:30.069 -t 00:08:35.320 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song011.mp3"
+2026-07-08 20:26:29.826 +05:00 [INF] Completed splitting Song 11 in 296ms
+2026-07-08 20:26:29.826 +05:00 [INF] Splitting Song 12: 4987.368292 - 4998.246271 -> Output\Song012.mp3
+2026-07-08 20:26:29.827 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:23:07.368 -t 00:00:10.877 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song012.mp3"
+2026-07-08 20:26:30.061 +05:00 [INF] Completed splitting Song 12 in 234ms
+2026-07-08 20:26:30.062 +05:00 [INF] Splitting Song 13: 5000.038437 - 5019.517271 -> Output\Song013.mp3
+2026-07-08 20:26:30.062 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:23:20.038 -t 00:00:19.478 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song013.mp3"
+2026-07-08 20:26:30.314 +05:00 [INF] Completed splitting Song 13 in 252ms
+2026-07-08 20:26:30.315 +05:00 [INF] Splitting Song 14: 5021.769438 - 5819.992125 -> Output\Song014.mp3
+2026-07-08 20:26:30.315 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:23:41.769 -t 00:13:18.222 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song014.mp3"
+2026-07-08 20:26:30.668 +05:00 [INF] Completed splitting Song 14 in 352ms
+2026-07-08 20:26:30.669 +05:00 [INF] Splitting Song 15: 5823.453812 - 6312.019271 -> Output\Song015.mp3
+2026-07-08 20:26:30.669 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:37:03.453 -t 00:08:08.565 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song015.mp3"
+2026-07-08 20:26:30.991 +05:00 [INF] Completed splitting Song 15 in 321ms
+2026-07-08 20:26:30.991 +05:00 [INF] Splitting Song 16: 6313.901125 - 7123.277646 -> Output\Song016.mp3
+2026-07-08 20:26:30.991 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:45:13.901 -t 00:13:29.376 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song016.mp3"
+2026-07-08 20:26:31.388 +05:00 [INF] Completed splitting Song 16 in 396ms
+2026-07-08 20:26:31.388 +05:00 [INF] Splitting Song 17: 7125.033583 - 7512.521375 -> Output\Song017.mp3
+2026-07-08 20:26:31.388 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:58:45.033 -t 00:06:27.487 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song017.mp3"
+2026-07-08 20:26:31.758 +05:00 [INF] Completed splitting Song 17 in 369ms
+2026-07-08 20:26:31.758 +05:00 [INF] Splitting Song 18: 7514.119458 - 7810.110104 -> Output\Song018.mp3
+2026-07-08 20:26:31.758 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 02:05:14.119 -t 00:04:55.990 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song018.mp3"
+2026-07-08 20:26:32.181 +05:00 [INF] Completed splitting Song 18 in 422ms
+2026-07-08 20:26:32.183 +05:00 [INF] Generating metadata files at Output\metadata.json and Output\songs.csv
+2026-07-08 20:26:32.281 +05:00 [INF] Album split successfully finished in "00:00:14.9371076".
+2026-07-08 20:27:41.839 +05:00 [INF] Starting album split process for: E:\SongSplitter\Input\Album.mp3
+2026-07-08 20:27:41.972 +05:00 [INF] Running silence detection: E:\FFmpeg\bin\ffmpeg.exe -i "E:\SongSplitter\Input\Album.mp3" -af silencedetect=noise=-20dB:d=1.5 -f null -
+2026-07-08 20:27:52.686 +05:00 [INF] Silence detection parsed 32 silence intervals.
+2026-07-08 20:27:52.744 +05:00 [INF] Calculated 26 song segments.
+2026-07-08 20:27:52.746 +05:00 [INF] Splitting Song 1: 0 - 435.752146 -> Output\Song001.mp3
+2026-07-08 20:27:52.747 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:00:00.000 -t 00:07:15.752 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song001.mp3"
+2026-07-08 20:27:52.865 +05:00 [INF] Completed splitting Song 1 in 118ms
+2026-07-08 20:27:52.866 +05:00 [INF] Splitting Song 2: 438.965188 - 1279.014146 -> Output\Song002.mp3
+2026-07-08 20:27:52.866 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:07:18.965 -t 00:14:00.048 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song002.mp3"
+2026-07-08 20:27:53.061 +05:00 [INF] Completed splitting Song 2 in 195ms
+2026-07-08 20:27:53.062 +05:00 [INF] Splitting Song 3: 1281.519896 - 1966.833396 -> Output\Song003.mp3
+2026-07-08 20:27:53.062 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:21:21.519 -t 00:11:25.313 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song003.mp3"
+2026-07-08 20:27:53.275 +05:00 [INF] Completed splitting Song 3 in 213ms
+2026-07-08 20:27:53.276 +05:00 [INF] Splitting Song 4: 1969.396313 - 2606.7175 -> Output\Song004.mp3
+2026-07-08 20:27:53.276 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:32:49.396 -t 00:10:37.321 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song004.mp3"
+2026-07-08 20:27:53.501 +05:00 [INF] Completed splitting Song 4 in 225ms
+2026-07-08 20:27:53.502 +05:00 [INF] Splitting Song 5: 2608.981708 - 2623.844208 -> Output\Song005.mp3
+2026-07-08 20:27:53.502 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:43:28.981 -t 00:00:14.862 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song005.mp3"
+2026-07-08 20:27:53.651 +05:00 [INF] Completed splitting Song 5 in 148ms
+2026-07-08 20:27:53.652 +05:00 [INF] Splitting Song 6: 2625.876458 - 3122.163417 -> Output\Song006.mp3
+2026-07-08 20:27:53.652 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:43:45.876 -t 00:08:16.286 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song006.mp3"
+2026-07-08 20:27:53.861 +05:00 [INF] Completed splitting Song 6 in 208ms
+2026-07-08 20:27:53.861 +05:00 [INF] Splitting Song 7: 3123.785437 - 3417.160333 -> Output\Song007.mp3
+2026-07-08 20:27:53.861 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:52:03.785 -t 00:04:53.374 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song007.mp3"
+2026-07-08 20:27:54.068 +05:00 [INF] Completed splitting Song 7 in 206ms
+2026-07-08 20:27:54.069 +05:00 [INF] Splitting Song 8: 3419.753875 - 3767.476729 -> Output\Song008.mp3
+2026-07-08 20:27:54.069 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:56:59.753 -t 00:05:47.722 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song008.mp3"
+2026-07-08 20:27:54.328 +05:00 [INF] Completed splitting Song 8 in 259ms
+2026-07-08 20:27:54.329 +05:00 [INF] Splitting Song 9: 3769.190271 - 4100.775458 -> Output\Song009.mp3
+2026-07-08 20:27:54.329 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:02:49.190 -t 00:05:31.585 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song009.mp3"
+2026-07-08 20:27:54.577 +05:00 [INF] Completed splitting Song 9 in 247ms
+2026-07-08 20:27:54.577 +05:00 [INF] Splitting Song 10: 4103.591667 - 4465.344292 -> Output\Song010.mp3
+2026-07-08 20:27:54.577 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:08:23.591 -t 00:06:01.752 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song010.mp3"
+2026-07-08 20:27:54.833 +05:00 [INF] Completed splitting Song 10 in 255ms
+2026-07-08 20:27:54.833 +05:00 [INF] Splitting Song 11: 4470.187708 - 4485.293271 -> Output\Song011.mp3
+2026-07-08 20:27:54.834 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:14:30.187 -t 00:00:15.105 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song011.mp3"
+2026-07-08 20:27:55.061 +05:00 [INF] Completed splitting Song 11 in 226ms
+2026-07-08 20:27:55.061 +05:00 [INF] Splitting Song 12: 4487.340312 - 4985.193083 -> Output\Song012.mp3
+2026-07-08 20:27:55.061 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:14:47.340 -t 00:08:17.852 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song012.mp3"
+2026-07-08 20:27:55.361 +05:00 [INF] Completed splitting Song 12 in 299ms
+2026-07-08 20:27:55.362 +05:00 [INF] Splitting Song 13: 4991.191083 - 4991.733812 -> Output\Song013.mp3
+2026-07-08 20:27:55.362 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:23:11.191 -t 00:00:00.542 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song013.mp3"
+2026-07-08 20:27:55.617 +05:00 [INF] Completed splitting Song 13 in 255ms
+2026-07-08 20:27:55.618 +05:00 [INF] Splitting Song 14: 4995.045354 - 4997.458542 -> Output\Song014.mp3
+2026-07-08 20:27:55.618 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:23:15.045 -t 00:00:02.413 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song014.mp3"
+2026-07-08 20:27:55.867 +05:00 [INF] Completed splitting Song 14 in 249ms
+2026-07-08 20:27:55.868 +05:00 [INF] Splitting Song 15: 5014.964771 - 5016.540229 -> Output\Song015.mp3
+2026-07-08 20:27:55.868 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:23:34.964 -t 00:00:01.575 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song015.mp3"
+2026-07-08 20:27:56.099 +05:00 [INF] Completed splitting Song 15 in 231ms
+2026-07-08 20:27:56.099 +05:00 [INF] Splitting Song 16: 5021.775167 - 5047.012875 -> Output\Song016.mp3
+2026-07-08 20:27:56.100 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:23:41.775 -t 00:00:25.237 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song016.mp3"
+2026-07-08 20:27:56.354 +05:00 [INF] Completed splitting Song 16 in 254ms
+2026-07-08 20:27:56.354 +05:00 [INF] Splitting Song 17: 5049.306854 - 5072.506354 -> Output\Song017.mp3
+2026-07-08 20:27:56.355 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:24:09.306 -t 00:00:23.199 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song017.mp3"
+2026-07-08 20:27:56.611 +05:00 [INF] Completed splitting Song 17 in 256ms
+2026-07-08 20:27:56.612 +05:00 [INF] Splitting Song 18: 5074.750479 - 5440.433687 -> Output\Song018.mp3
+2026-07-08 20:27:56.612 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:24:34.750 -t 00:06:05.683 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song018.mp3"
+2026-07-08 20:27:56.914 +05:00 [INF] Completed splitting Song 18 in 302ms
+2026-07-08 20:27:56.915 +05:00 [INF] Splitting Song 19: 5442.149896 - 5819.602625 -> Output\Song019.mp3
+2026-07-08 20:27:56.915 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:30:42.149 -t 00:06:17.452 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song019.mp3"
+2026-07-08 20:27:57.211 +05:00 [INF] Completed splitting Song 19 in 296ms
+2026-07-08 20:27:57.212 +05:00 [INF] Splitting Song 20: 5823.453958 - 6311.432979 -> Output\Song020.mp3
+2026-07-08 20:27:57.212 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:37:03.453 -t 00:08:07.979 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song020.mp3"
+2026-07-08 20:27:57.547 +05:00 [INF] Completed splitting Song 20 in 334ms
+2026-07-08 20:27:57.547 +05:00 [INF] Splitting Song 21: 6313.926167 - 6674.346146 -> Output\Song021.mp3
+2026-07-08 20:27:57.548 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:45:13.926 -t 00:06:00.419 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song021.mp3"
+2026-07-08 20:27:57.875 +05:00 [INF] Completed splitting Song 21 in 327ms
+2026-07-08 20:27:57.876 +05:00 [INF] Splitting Song 22: 6676.087417 - 6678.085312 -> Output\Song022.mp3
+2026-07-08 20:27:57.876 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:51:16.087 -t 00:00:01.997 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song022.mp3"
+2026-07-08 20:27:58.184 +05:00 [INF] Completed splitting Song 22 in 307ms
+2026-07-08 20:27:58.184 +05:00 [INF] Splitting Song 23: 6680.958729 - 6683.470083 -> Output\Song023.mp3
+2026-07-08 20:27:58.184 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:51:20.958 -t 00:00:02.511 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song023.mp3"
+2026-07-08 20:27:58.476 +05:00 [INF] Completed splitting Song 23 in 292ms
+2026-07-08 20:27:58.477 +05:00 [INF] Splitting Song 24: 6685.855208 - 7123.064562 -> Output\Song024.mp3
+2026-07-08 20:27:58.477 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:51:25.855 -t 00:07:17.209 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song024.mp3"
+2026-07-08 20:27:58.831 +05:00 [INF] Completed splitting Song 24 in 353ms
+2026-07-08 20:27:58.831 +05:00 [INF] Splitting Song 25: 7125.046021 - 7512.226958 -> Output\Song025.mp3
+2026-07-08 20:27:58.832 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:58:45.046 -t 00:06:27.180 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song025.mp3"
+2026-07-08 20:27:59.203 +05:00 [INF] Completed splitting Song 25 in 371ms
+2026-07-08 20:27:59.204 +05:00 [INF] Splitting Song 26: 7514.131271 - 7809.811375 -> Output\Song026.mp3
+2026-07-08 20:27:59.204 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 02:05:14.131 -t 00:04:55.680 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song026.mp3"
+2026-07-08 20:27:59.568 +05:00 [INF] Completed splitting Song 26 in 364ms
+2026-07-08 20:27:59.570 +05:00 [INF] Generating metadata files at Output\metadata.json and Output\songs.csv
+2026-07-08 20:27:59.648 +05:00 [INF] Album split successfully finished in "00:00:17.8545333".
+2026-07-08 20:28:53.862 +05:00 [INF] Starting album split process for: E:\SongSplitter\Input\Album.mp3
+2026-07-08 20:28:53.981 +05:00 [INF] Running silence detection: E:\FFmpeg\bin\ffmpeg.exe -i "E:\SongSplitter\Input\Album.mp3" -af silencedetect=noise=-15dB:d=1.5 -f null -
+2026-07-08 20:29:04.456 +05:00 [INF] Silence detection parsed 34 silence intervals.
+2026-07-08 20:29:04.511 +05:00 [INF] Calculated 34 song segments.
+2026-07-08 20:29:04.513 +05:00 [INF] Splitting Song 1: 0 - 435.537833 -> Output\Song001.mp3
+2026-07-08 20:29:04.514 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:00:00.000 -t 00:07:15.537 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song001.mp3"
+2026-07-08 20:29:04.629 +05:00 [INF] Completed splitting Song 1 in 116ms
+2026-07-08 20:29:04.631 +05:00 [INF] Splitting Song 2: 438.979708 - 857.744021 -> Output\Song002.mp3
+2026-07-08 20:29:04.631 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:07:18.979 -t 00:06:58.764 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song002.mp3"
+2026-07-08 20:29:04.770 +05:00 [INF] Completed splitting Song 2 in 139ms
+2026-07-08 20:29:04.771 +05:00 [INF] Splitting Song 3: 859.448062 - 1278.494708 -> Output\Song003.mp3
+2026-07-08 20:29:04.771 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:14:19.448 -t 00:06:59.046 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song003.mp3"
+2026-07-08 20:29:04.915 +05:00 [INF] Completed splitting Song 3 in 144ms
+2026-07-08 20:29:04.916 +05:00 [INF] Splitting Song 4: 1281.526167 - 1620.184229 -> Output\Song004.mp3
+2026-07-08 20:29:04.916 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:21:21.526 -t 00:05:38.658 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song004.mp3"
+2026-07-08 20:29:05.074 +05:00 [INF] Completed splitting Song 4 in 157ms
+2026-07-08 20:29:05.075 +05:00 [INF] Splitting Song 5: 1621.762187 - 1966.581521 -> Output\Song005.mp3
+2026-07-08 20:29:05.075 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:27:01.762 -t 00:05:44.819 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song005.mp3"
+2026-07-08 20:29:05.248 +05:00 [INF] Completed splitting Song 5 in 172ms
+2026-07-08 20:29:05.248 +05:00 [INF] Splitting Song 6: 1969.398812 - 2342.762583 -> Output\Song006.mp3
+2026-07-08 20:29:05.248 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:32:49.398 -t 00:06:13.363 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song006.mp3"
+2026-07-08 20:29:05.433 +05:00 [INF] Completed splitting Song 6 in 184ms
+2026-07-08 20:29:05.433 +05:00 [INF] Splitting Song 7: 2344.449854 - 2606.545146 -> Output\Song007.mp3
+2026-07-08 20:29:05.433 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:39:04.449 -t 00:04:22.095 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song007.mp3"
+2026-07-08 20:29:05.608 +05:00 [INF] Completed splitting Song 7 in 174ms
+2026-07-08 20:29:05.608 +05:00 [INF] Splitting Song 8: 2608.982208 - 2612.972271 -> Output\Song008.mp3
+2026-07-08 20:29:05.608 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:43:28.982 -t 00:00:03.990 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song008.mp3"
+2026-07-08 20:29:05.768 +05:00 [INF] Completed splitting Song 8 in 159ms
+2026-07-08 20:29:05.769 +05:00 [INF] Splitting Song 9: 2614.715146 - 2617.790062 -> Output\Song009.mp3
+2026-07-08 20:29:05.769 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:43:34.715 -t 00:00:03.074 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song009.mp3"
+2026-07-08 20:29:05.925 +05:00 [INF] Completed splitting Song 9 in 156ms
+2026-07-08 20:29:05.926 +05:00 [INF] Splitting Song 10: 2619.680146 - 2623.669437 -> Output\Song010.mp3
+2026-07-08 20:29:05.926 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:43:39.680 -t 00:00:03.989 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song010.mp3"
+2026-07-08 20:29:06.090 +05:00 [INF] Completed splitting Song 10 in 164ms
+2026-07-08 20:29:06.091 +05:00 [INF] Splitting Song 11: 2626.000687 - 3121.755917 -> Output\Song011.mp3
+2026-07-08 20:29:06.091 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:43:46.000 -t 00:08:15.755 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song011.mp3"
+2026-07-08 20:29:06.310 +05:00 [INF] Completed splitting Song 11 in 219ms
+2026-07-08 20:29:06.310 +05:00 [INF] Splitting Song 12: 3123.789875 - 3416.737146 -> Output\Song012.mp3
+2026-07-08 20:29:06.311 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:52:03.789 -t 00:04:52.947 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song012.mp3"
+2026-07-08 20:29:06.520 +05:00 [INF] Completed splitting Song 12 in 209ms
+2026-07-08 20:29:06.520 +05:00 [INF] Splitting Song 13: 3419.758771 - 3767.151771 -> Output\Song013.mp3
+2026-07-08 20:29:06.520 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:56:59.758 -t 00:05:47.393 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song013.mp3"
+2026-07-08 20:29:06.771 +05:00 [INF] Completed splitting Song 13 in 250ms
+2026-07-08 20:29:06.772 +05:00 [INF] Splitting Song 14: 3769.190875 - 4100.064875 -> Output\Song014.mp3
+2026-07-08 20:29:06.772 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:02:49.190 -t 00:05:30.874 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song014.mp3"
+2026-07-08 20:29:07.013 +05:00 [INF] Completed splitting Song 14 in 241ms
+2026-07-08 20:29:07.014 +05:00 [INF] Splitting Song 15: 4103.591771 - 4465.131208 -> Output\Song015.mp3
+2026-07-08 20:29:07.014 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:08:23.591 -t 00:06:01.539 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song015.mp3"
+2026-07-08 20:29:07.270 +05:00 [INF] Completed splitting Song 15 in 256ms
+2026-07-08 20:29:07.271 +05:00 [INF] Splitting Song 16: 4472.473563 - 4473.841083 -> Output\Song016.mp3
+2026-07-08 20:29:07.271 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:14:32.473 -t 00:00:01.367 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song016.mp3"
+2026-07-08 20:29:07.491 +05:00 [INF] Completed splitting Song 16 in 220ms
+2026-07-08 20:29:07.492 +05:00 [INF] Splitting Song 17: 4475.927354 - 4484.742604 -> Output\Song017.mp3
+2026-07-08 20:29:07.492 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:14:35.927 -t 00:00:08.815 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song017.mp3"
+2026-07-08 20:29:07.715 +05:00 [INF] Completed splitting Song 17 in 222ms
+2026-07-08 20:29:07.715 +05:00 [INF] Splitting Song 18: 4489.102042 - 4984.983958 -> Output\Song018.mp3
+2026-07-08 20:29:07.715 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:14:49.102 -t 00:08:15.881 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song018.mp3"
+2026-07-08 20:29:07.988 +05:00 [INF] Completed splitting Song 18 in 273ms
+2026-07-08 20:29:07.989 +05:00 [INF] Splitting Song 19: 5021.796854 - 5032.051042 -> Output\Song019.mp3
+2026-07-08 20:29:07.989 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:23:41.796 -t 00:00:10.254 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song019.mp3"
+2026-07-08 20:29:08.233 +05:00 [INF] Completed splitting Song 19 in 244ms
+2026-07-08 20:29:08.234 +05:00 [INF] Splitting Song 20: 5035.0035 - 5045.431979 -> Output\Song020.mp3
+2026-07-08 20:29:08.234 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:23:55.003 -t 00:00:10.428 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song020.mp3"
+2026-07-08 20:29:08.486 +05:00 [INF] Completed splitting Song 20 in 252ms
+2026-07-08 20:29:08.487 +05:00 [INF] Splitting Song 21: 5051.098229 - 5062.591562 -> Output\Song021.mp3
+2026-07-08 20:29:08.487 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:24:11.098 -t 00:00:11.493 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song021.mp3"
+2026-07-08 20:29:08.732 +05:00 [INF] Completed splitting Song 21 in 245ms
+2026-07-08 20:29:08.733 +05:00 [INF] Splitting Song 22: 5064.112062 - 5065.965708 -> Output\Song022.mp3
+2026-07-08 20:29:08.733 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:24:24.112 -t 00:00:01.853 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song022.mp3"
+2026-07-08 20:29:08.998 +05:00 [INF] Completed splitting Song 22 in 264ms
+2026-07-08 20:29:08.998 +05:00 [INF] Splitting Song 23: 5069.405042 - 5071.419146 -> Output\Song023.mp3
+2026-07-08 20:29:08.998 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:24:29.405 -t 00:00:02.014 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song023.mp3"
+2026-07-08 20:29:09.258 +05:00 [INF] Completed splitting Song 23 in 260ms
+2026-07-08 20:29:09.259 +05:00 [INF] Splitting Song 24: 5074.751562 - 5440.159792 -> Output\Song024.mp3
+2026-07-08 20:29:09.259 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:24:34.751 -t 00:06:05.408 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song024.mp3"
+2026-07-08 20:29:09.572 +05:00 [INF] Completed splitting Song 24 in 313ms
+2026-07-08 20:29:09.573 +05:00 [INF] Splitting Song 25: 5442.156458 - 5819.345875 -> Output\Song025.mp3
+2026-07-08 20:29:09.573 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:30:42.156 -t 00:06:17.189 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song025.mp3"
+2026-07-08 20:29:09.888 +05:00 [INF] Completed splitting Song 25 in 314ms
+2026-07-08 20:29:09.888 +05:00 [INF] Splitting Song 26: 5823.480312 - 6311.134146 -> Output\Song026.mp3
+2026-07-08 20:29:09.888 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:37:03.480 -t 00:08:07.653 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song026.mp3"
+2026-07-08 20:29:10.225 +05:00 [INF] Completed splitting Song 26 in 336ms
+2026-07-08 20:29:10.225 +05:00 [INF] Splitting Song 27: 6313.929458 - 6674.040437 -> Output\Song027.mp3
+2026-07-08 20:29:10.226 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:45:13.929 -t 00:06:00.110 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song027.mp3"
+2026-07-08 20:29:10.566 +05:00 [INF] Completed splitting Song 27 in 340ms
+2026-07-08 20:29:10.566 +05:00 [INF] Splitting Song 28: 6676.107208 - 6676.8995 -> Output\Song028.mp3
+2026-07-08 20:29:10.566 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:51:16.107 -t 00:00:00.792 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song028.mp3"
+2026-07-08 20:29:10.878 +05:00 [INF] Completed splitting Song 28 in 311ms
+2026-07-08 20:29:10.878 +05:00 [INF] Splitting Song 29: 6680.971375 - 6681.969 -> Output\Song029.mp3
+2026-07-08 20:29:10.878 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:51:20.971 -t 00:00:00.997 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song029.mp3"
+2026-07-08 20:29:11.204 +05:00 [INF] Completed splitting Song 29 in 325ms
+2026-07-08 20:29:11.205 +05:00 [INF] Splitting Song 30: 6685.859583 - 6695.599354 -> Output\Song030.mp3
+2026-07-08 20:29:11.205 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:51:25.859 -t 00:00:09.739 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song030.mp3"
+2026-07-08 20:29:11.506 +05:00 [INF] Completed splitting Song 30 in 301ms
+2026-07-08 20:29:11.507 +05:00 [INF] Splitting Song 31: 6699.489479 - 6700.400083 -> Output\Song031.mp3
+2026-07-08 20:29:11.507 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:51:39.489 -t 00:00:00.910 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song031.mp3"
+2026-07-08 20:29:11.800 +05:00 [INF] Completed splitting Song 31 in 293ms
+2026-07-08 20:29:11.801 +05:00 [INF] Splitting Song 32: 6703.736687 - 7122.92725 -> Output\Song032.mp3
+2026-07-08 20:29:11.801 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:51:43.736 -t 00:06:59.190 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song032.mp3"
+2026-07-08 20:29:12.156 +05:00 [INF] Completed splitting Song 32 in 355ms
+2026-07-08 20:29:12.157 +05:00 [INF] Splitting Song 33: 7125.050187 - 7511.818438 -> Output\Song033.mp3
+2026-07-08 20:29:12.157 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:58:45.050 -t 00:06:26.768 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song033.mp3"
+2026-07-08 20:29:12.531 +05:00 [INF] Completed splitting Song 33 in 373ms
+2026-07-08 20:29:12.531 +05:00 [INF] Splitting Song 34: 7514.131333 - 7809.526917 -> Output\Song034.mp3
+2026-07-08 20:29:12.531 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 02:05:14.131 -t 00:04:55.395 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song034.mp3"
+2026-07-08 20:29:12.913 +05:00 [INF] Completed splitting Song 34 in 382ms
+2026-07-08 20:29:12.915 +05:00 [INF] Generating metadata files at Output\metadata.json and Output\songs.csv
+2026-07-08 20:29:12.994 +05:00 [INF] Album split successfully finished in "00:00:19.1594777".
+2026-07-08 20:35:50.865 +05:00 [INF] Starting album split process for: E:\SongSplitter\Input\Album.mp3
+2026-07-08 20:35:51.021 +05:00 [INF] Running silence detection: E:\FFmpeg\bin\ffmpeg.exe -i "E:\SongSplitter\Input\Album.mp3" -af silencedetect=noise=-15dB:d=2.5 -f null -
+2026-07-08 20:36:01.014 +05:00 [INF] Silence detection parsed 19 silence intervals.
+2026-07-08 20:36:01.072 +05:00 [INF] Calculated 19 song segments.
+2026-07-08 20:36:01.073 +05:00 [INF] Splitting Song 1: 0 - 435.537833 -> Output\Song001.mp3
+2026-07-08 20:36:01.074 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:00:00.000 -t 00:07:15.537 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song001.mp3"
+2026-07-08 20:36:01.192 +05:00 [INF] Completed splitting Song 1 in 118ms
+2026-07-08 20:36:01.193 +05:00 [INF] Splitting Song 2: 438.979708 - 1278.494708 -> Output\Song002.mp3
+2026-07-08 20:36:01.194 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:07:18.979 -t 00:13:59.514 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song002.mp3"
+2026-07-08 20:36:01.375 +05:00 [INF] Completed splitting Song 2 in 181ms
+2026-07-08 20:36:01.375 +05:00 [INF] Splitting Song 3: 1281.526167 - 1966.581521 -> Output\Song003.mp3
+2026-07-08 20:36:01.375 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:21:21.526 -t 00:11:25.055 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song003.mp3"
+2026-07-08 20:36:01.585 +05:00 [INF] Completed splitting Song 3 in 209ms
+2026-07-08 20:36:01.586 +05:00 [INF] Splitting Song 4: 1969.398812 - 3416.737146 -> Output\Song004.mp3
+2026-07-08 20:36:01.586 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:32:49.398 -t 00:24:07.338 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song004.mp3"
+2026-07-08 20:36:01.910 +05:00 [INF] Completed splitting Song 4 in 323ms
+2026-07-08 20:36:01.910 +05:00 [INF] Splitting Song 5: 3419.758771 - 4100.064875 -> Output\Song005.mp3
+2026-07-08 20:36:01.911 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:56:59.758 -t 00:11:20.306 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song005.mp3"
+2026-07-08 20:36:02.176 +05:00 [INF] Completed splitting Song 5 in 265ms
+2026-07-08 20:36:02.177 +05:00 [INF] Splitting Song 6: 4103.591771 - 4465.131208 -> Output\Song006.mp3
+2026-07-08 20:36:02.177 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:08:23.591 -t 00:06:01.539 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song006.mp3"
+2026-07-08 20:36:02.450 +05:00 [INF] Completed splitting Song 6 in 273ms
+2026-07-08 20:36:02.451 +05:00 [INF] Splitting Song 7: 4472.473563 - 4484.742604 -> Output\Song007.mp3
+2026-07-08 20:36:02.451 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:14:32.473 -t 00:00:12.269 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song007.mp3"
+2026-07-08 20:36:02.672 +05:00 [INF] Completed splitting Song 7 in 221ms
+2026-07-08 20:36:02.672 +05:00 [INF] Splitting Song 8: 4489.102042 - 4984.983958 -> Output\Song008.mp3
+2026-07-08 20:36:02.673 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:14:49.102 -t 00:08:15.881 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song008.mp3"
+2026-07-08 20:36:02.955 +05:00 [INF] Completed splitting Song 8 in 282ms
+2026-07-08 20:36:02.956 +05:00 [INF] Splitting Song 9: 5021.796854 - 5032.051042 -> Output\Song009.mp3
+2026-07-08 20:36:02.956 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:23:41.796 -t 00:00:10.254 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song009.mp3"
+2026-07-08 20:36:03.200 +05:00 [INF] Completed splitting Song 9 in 243ms
+2026-07-08 20:36:03.201 +05:00 [INF] Splitting Song 10: 5035.0035 - 5045.431979 -> Output\Song010.mp3
+2026-07-08 20:36:03.201 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:23:55.003 -t 00:00:10.428 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song010.mp3"
+2026-07-08 20:36:03.444 +05:00 [INF] Completed splitting Song 10 in 243ms
+2026-07-08 20:36:03.445 +05:00 [INF] Splitting Song 11: 5051.098229 - 5065.965708 -> Output\Song011.mp3
+2026-07-08 20:36:03.445 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:24:11.098 -t 00:00:14.867 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song011.mp3"
+2026-07-08 20:36:03.696 +05:00 [INF] Completed splitting Song 11 in 251ms
+2026-07-08 20:36:03.697 +05:00 [INF] Splitting Song 12: 5069.405042 - 5071.419146 -> Output\Song012.mp3
+2026-07-08 20:36:03.697 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:24:29.405 -t 00:00:02.014 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song012.mp3"
+2026-07-08 20:36:03.924 +05:00 [INF] Completed splitting Song 12 in 226ms
+2026-07-08 20:36:03.924 +05:00 [INF] Splitting Song 13: 5074.751562 - 5819.345875 -> Output\Song013.mp3
+2026-07-08 20:36:03.924 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:24:34.751 -t 00:12:24.594 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song013.mp3"
+2026-07-08 20:36:04.246 +05:00 [INF] Completed splitting Song 13 in 322ms
+2026-07-08 20:36:04.247 +05:00 [INF] Splitting Song 14: 5823.480312 - 6311.134146 -> Output\Song014.mp3
+2026-07-08 20:36:04.247 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:37:03.480 -t 00:08:07.653 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song014.mp3"
+2026-07-08 20:36:04.575 +05:00 [INF] Completed splitting Song 14 in 327ms
+2026-07-08 20:36:04.575 +05:00 [INF] Splitting Song 15: 6313.929458 - 6676.8995 -> Output\Song015.mp3
+2026-07-08 20:36:04.576 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:45:13.929 -t 00:06:02.970 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song015.mp3"
+2026-07-08 20:36:04.899 +05:00 [INF] Completed splitting Song 15 in 323ms
+2026-07-08 20:36:04.900 +05:00 [INF] Splitting Song 16: 6680.971375 - 6681.969 -> Output\Song016.mp3
+2026-07-08 20:36:04.900 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:51:20.971 -t 00:00:00.997 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song016.mp3"
+2026-07-08 20:36:05.198 +05:00 [INF] Completed splitting Song 16 in 298ms
+2026-07-08 20:36:05.198 +05:00 [INF] Splitting Song 17: 6685.859583 - 6695.599354 -> Output\Song017.mp3
+2026-07-08 20:36:05.199 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:51:25.859 -t 00:00:09.739 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song017.mp3"
+2026-07-08 20:36:05.495 +05:00 [INF] Completed splitting Song 17 in 295ms
+2026-07-08 20:36:05.495 +05:00 [INF] Splitting Song 18: 6699.489479 - 6700.400083 -> Output\Song018.mp3
+2026-07-08 20:36:05.495 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:51:39.489 -t 00:00:00.910 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song018.mp3"
+2026-07-08 20:36:05.782 +05:00 [INF] Completed splitting Song 18 in 287ms
+2026-07-08 20:36:05.783 +05:00 [INF] Splitting Song 19: 6703.736687 - 7809.526917 -> Output\Song019.mp3
+2026-07-08 20:36:05.783 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:51:43.736 -t 00:18:25.790 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song019.mp3"
+2026-07-08 20:36:06.217 +05:00 [INF] Completed splitting Song 19 in 434ms
+2026-07-08 20:36:06.220 +05:00 [INF] Generating metadata files at Output\metadata.json and Output\songs.csv
+2026-07-08 20:36:06.301 +05:00 [INF] Album split successfully finished in "00:00:15.4708462".
+2026-07-08 20:37:50.558 +05:00 [INF] Starting album split process for: E:\SongSplitter\Input\Album.mp3
+2026-07-08 20:37:50.674 +05:00 [INF] Running silence detection: E:\FFmpeg\bin\ffmpeg.exe -i "E:\SongSplitter\Input\Album.mp3" -af silencedetect=noise=-15dB:d=1.5 -f null -
+2026-07-08 20:38:00.951 +05:00 [INF] Silence detection parsed 34 silence intervals.
+2026-07-08 20:38:01.015 +05:00 [INF] Calculated 34 song segments.
+2026-07-08 20:38:01.016 +05:00 [INF] Splitting Song 1: 0 - 435.537833 -> Output\Song001.mp3
+2026-07-08 20:38:01.017 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:00:00.000 -t 00:07:15.537 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song001.mp3"
+2026-07-08 20:38:01.131 +05:00 [INF] Completed splitting Song 1 in 114ms
+2026-07-08 20:38:01.133 +05:00 [INF] Splitting Song 2: 438.979708 - 857.744021 -> Output\Song002.mp3
+2026-07-08 20:38:01.133 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:07:18.979 -t 00:06:58.764 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song002.mp3"
+2026-07-08 20:38:01.262 +05:00 [INF] Completed splitting Song 2 in 128ms
+2026-07-08 20:38:01.262 +05:00 [INF] Splitting Song 3: 859.448062 - 1278.494708 -> Output\Song003.mp3
+2026-07-08 20:38:01.263 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:14:19.448 -t 00:06:59.046 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song003.mp3"
+2026-07-08 20:38:01.408 +05:00 [INF] Completed splitting Song 3 in 145ms
+2026-07-08 20:38:01.409 +05:00 [INF] Splitting Song 4: 1281.526167 - 1620.184229 -> Output\Song004.mp3
+2026-07-08 20:38:01.409 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:21:21.526 -t 00:05:38.658 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song004.mp3"
+2026-07-08 20:38:01.596 +05:00 [INF] Completed splitting Song 4 in 186ms
+2026-07-08 20:38:01.596 +05:00 [INF] Splitting Song 5: 1621.762187 - 1966.581521 -> Output\Song005.mp3
+2026-07-08 20:38:01.596 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:27:01.762 -t 00:05:44.819 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song005.mp3"
+2026-07-08 20:38:01.788 +05:00 [INF] Completed splitting Song 5 in 191ms
+2026-07-08 20:38:01.789 +05:00 [INF] Splitting Song 6: 1969.398812 - 2342.762583 -> Output\Song006.mp3
+2026-07-08 20:38:01.789 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:32:49.398 -t 00:06:13.363 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song006.mp3"
+2026-07-08 20:38:02.043 +05:00 [INF] Completed splitting Song 6 in 253ms
+2026-07-08 20:38:02.043 +05:00 [INF] Splitting Song 7: 2344.449854 - 2606.545146 -> Output\Song007.mp3
+2026-07-08 20:38:02.044 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:39:04.449 -t 00:04:22.095 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song007.mp3"
+2026-07-08 20:38:02.330 +05:00 [INF] Completed splitting Song 7 in 286ms
+2026-07-08 20:38:02.331 +05:00 [INF] Splitting Song 8: 2608.982208 - 2612.972271 -> Output\Song008.mp3
+2026-07-08 20:38:02.332 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:43:28.982 -t 00:00:03.990 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song008.mp3"
+2026-07-08 20:38:02.533 +05:00 [INF] Completed splitting Song 8 in 201ms
+2026-07-08 20:38:02.534 +05:00 [INF] Splitting Song 9: 2614.715146 - 2617.790062 -> Output\Song009.mp3
+2026-07-08 20:38:02.534 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:43:34.715 -t 00:00:03.074 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song009.mp3"
+2026-07-08 20:38:02.700 +05:00 [INF] Completed splitting Song 9 in 165ms
+2026-07-08 20:38:02.700 +05:00 [INF] Splitting Song 10: 2619.680146 - 2623.669437 -> Output\Song010.mp3
+2026-07-08 20:38:02.700 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:43:39.680 -t 00:00:03.989 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song010.mp3"
+2026-07-08 20:38:02.879 +05:00 [INF] Completed splitting Song 10 in 179ms
+2026-07-08 20:38:02.880 +05:00 [INF] Splitting Song 11: 2626.000687 - 3121.755917 -> Output\Song011.mp3
+2026-07-08 20:38:02.880 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:43:46.000 -t 00:08:15.755 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song011.mp3"
+2026-07-08 20:38:03.092 +05:00 [INF] Completed splitting Song 11 in 212ms
+2026-07-08 20:38:03.093 +05:00 [INF] Splitting Song 12: 3123.789875 - 3416.737146 -> Output\Song012.mp3
+2026-07-08 20:38:03.093 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:52:03.789 -t 00:04:52.947 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song012.mp3"
+2026-07-08 20:38:03.313 +05:00 [INF] Completed splitting Song 12 in 219ms
+2026-07-08 20:38:03.313 +05:00 [INF] Splitting Song 13: 3419.758771 - 3767.151771 -> Output\Song013.mp3
+2026-07-08 20:38:03.313 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:56:59.758 -t 00:05:47.393 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song013.mp3"
+2026-07-08 20:38:03.536 +05:00 [INF] Completed splitting Song 13 in 223ms
+2026-07-08 20:38:03.537 +05:00 [INF] Splitting Song 14: 3769.190875 - 4100.064875 -> Output\Song014.mp3
+2026-07-08 20:38:03.537 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:02:49.190 -t 00:05:30.874 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song014.mp3"
+2026-07-08 20:38:03.781 +05:00 [INF] Completed splitting Song 14 in 243ms
+2026-07-08 20:38:03.781 +05:00 [INF] Splitting Song 15: 4103.591771 - 4465.131208 -> Output\Song015.mp3
+2026-07-08 20:38:03.782 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:08:23.591 -t 00:06:01.539 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song015.mp3"
+2026-07-08 20:38:04.037 +05:00 [INF] Completed splitting Song 15 in 255ms
+2026-07-08 20:38:04.037 +05:00 [INF] Splitting Song 16: 4472.473563 - 4473.841083 -> Output\Song016.mp3
+2026-07-08 20:38:04.037 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:14:32.473 -t 00:00:01.367 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song016.mp3"
+2026-07-08 20:38:04.255 +05:00 [INF] Completed splitting Song 16 in 218ms
+2026-07-08 20:38:04.256 +05:00 [INF] Splitting Song 17: 4475.927354 - 4484.742604 -> Output\Song017.mp3
+2026-07-08 20:38:04.256 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:14:35.927 -t 00:00:08.815 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song017.mp3"
+2026-07-08 20:38:04.475 +05:00 [INF] Completed splitting Song 17 in 219ms
+2026-07-08 20:38:04.476 +05:00 [INF] Splitting Song 18: 4489.102042 - 4984.983958 -> Output\Song018.mp3
+2026-07-08 20:38:04.476 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:14:49.102 -t 00:08:15.881 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song018.mp3"
+2026-07-08 20:38:04.786 +05:00 [INF] Completed splitting Song 18 in 309ms
+2026-07-08 20:38:04.786 +05:00 [INF] Splitting Song 19: 5021.796854 - 5032.051042 -> Output\Song019.mp3
+2026-07-08 20:38:04.786 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:23:41.796 -t 00:00:10.254 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song019.mp3"
+2026-07-08 20:38:05.039 +05:00 [INF] Completed splitting Song 19 in 252ms
+2026-07-08 20:38:05.039 +05:00 [INF] Splitting Song 20: 5035.0035 - 5045.431979 -> Output\Song020.mp3
+2026-07-08 20:38:05.040 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:23:55.003 -t 00:00:10.428 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song020.mp3"
+2026-07-08 20:38:05.290 +05:00 [INF] Completed splitting Song 20 in 250ms
+2026-07-08 20:38:05.291 +05:00 [INF] Splitting Song 21: 5051.098229 - 5062.591562 -> Output\Song021.mp3
+2026-07-08 20:38:05.291 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:24:11.098 -t 00:00:11.493 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song021.mp3"
+2026-07-08 20:38:05.520 +05:00 [INF] Completed splitting Song 21 in 229ms
+2026-07-08 20:38:05.521 +05:00 [INF] Splitting Song 22: 5064.112062 - 5065.965708 -> Output\Song022.mp3
+2026-07-08 20:38:05.521 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:24:24.112 -t 00:00:01.853 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song022.mp3"
+2026-07-08 20:38:05.754 +05:00 [INF] Completed splitting Song 22 in 233ms
+2026-07-08 20:38:05.755 +05:00 [INF] Splitting Song 23: 5069.405042 - 5071.419146 -> Output\Song023.mp3
+2026-07-08 20:38:05.755 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:24:29.405 -t 00:00:02.014 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song023.mp3"
+2026-07-08 20:38:05.999 +05:00 [INF] Completed splitting Song 23 in 244ms
+2026-07-08 20:38:06.000 +05:00 [INF] Splitting Song 24: 5074.751562 - 5440.159792 -> Output\Song024.mp3
+2026-07-08 20:38:06.000 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:24:34.751 -t 00:06:05.408 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song024.mp3"
+2026-07-08 20:38:06.283 +05:00 [INF] Completed splitting Song 24 in 283ms
+2026-07-08 20:38:06.284 +05:00 [INF] Splitting Song 25: 5442.156458 - 5819.345875 -> Output\Song025.mp3
+2026-07-08 20:38:06.284 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:30:42.156 -t 00:06:17.189 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song025.mp3"
+2026-07-08 20:38:06.582 +05:00 [INF] Completed splitting Song 25 in 297ms
+2026-07-08 20:38:06.583 +05:00 [INF] Splitting Song 26: 5823.480312 - 6311.134146 -> Output\Song026.mp3
+2026-07-08 20:38:06.583 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:37:03.480 -t 00:08:07.653 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song026.mp3"
+2026-07-08 20:38:06.899 +05:00 [INF] Completed splitting Song 26 in 316ms
+2026-07-08 20:38:06.900 +05:00 [INF] Splitting Song 27: 6313.929458 - 6674.040437 -> Output\Song027.mp3
+2026-07-08 20:38:06.900 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:45:13.929 -t 00:06:00.110 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song027.mp3"
+2026-07-08 20:38:07.237 +05:00 [INF] Completed splitting Song 27 in 337ms
+2026-07-08 20:38:07.238 +05:00 [INF] Splitting Song 28: 6676.107208 - 6676.8995 -> Output\Song028.mp3
+2026-07-08 20:38:07.238 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:51:16.107 -t 00:00:00.792 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song028.mp3"
+2026-07-08 20:38:07.523 +05:00 [INF] Completed splitting Song 28 in 285ms
+2026-07-08 20:38:07.524 +05:00 [INF] Splitting Song 29: 6680.971375 - 6681.969 -> Output\Song029.mp3
+2026-07-08 20:38:07.524 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:51:20.971 -t 00:00:00.997 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song029.mp3"
+2026-07-08 20:38:07.813 +05:00 [INF] Completed splitting Song 29 in 288ms
+2026-07-08 20:38:07.813 +05:00 [INF] Splitting Song 30: 6685.859583 - 6695.599354 -> Output\Song030.mp3
+2026-07-08 20:38:07.813 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:51:25.859 -t 00:00:09.739 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song030.mp3"
+2026-07-08 20:38:08.112 +05:00 [INF] Completed splitting Song 30 in 299ms
+2026-07-08 20:38:08.113 +05:00 [INF] Splitting Song 31: 6699.489479 - 6700.400083 -> Output\Song031.mp3
+2026-07-08 20:38:08.113 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:51:39.489 -t 00:00:00.910 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song031.mp3"
+2026-07-08 20:38:08.399 +05:00 [INF] Completed splitting Song 31 in 286ms
+2026-07-08 20:38:08.400 +05:00 [INF] Splitting Song 32: 6703.736687 - 7122.92725 -> Output\Song032.mp3
+2026-07-08 20:38:08.400 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:51:43.736 -t 00:06:59.190 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song032.mp3"
+2026-07-08 20:38:08.732 +05:00 [INF] Completed splitting Song 32 in 332ms
+2026-07-08 20:38:08.733 +05:00 [INF] Splitting Song 33: 7125.050187 - 7511.818438 -> Output\Song033.mp3
+2026-07-08 20:38:08.733 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:58:45.050 -t 00:06:26.768 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song033.mp3"
+2026-07-08 20:38:09.074 +05:00 [INF] Completed splitting Song 33 in 340ms
+2026-07-08 20:38:09.074 +05:00 [INF] Splitting Song 34: 7514.131333 - 7809.526917 -> Output\Song034.mp3
+2026-07-08 20:38:09.074 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 02:05:14.131 -t 00:04:55.395 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song034.mp3"
+2026-07-08 20:38:09.457 +05:00 [INF] Completed splitting Song 34 in 382ms
+2026-07-08 20:38:09.459 +05:00 [INF] Generating metadata files at Output\metadata.json and Output\songs.csv
+2026-07-08 20:38:09.541 +05:00 [INF] Album split successfully finished in "00:00:19.0265567".
+2026-07-08 21:07:33.283 +05:00 [INF] Starting album split process for: E:\SongSplitter\Input\Album.mp3
+2026-07-08 21:07:33.421 +05:00 [INF] Running silence detection: E:\FFmpeg\bin\ffmpeg.exe -i "E:\SongSplitter\Input\Album.mp3" -af silencedetect=noise=-15dB:d=1.5 -f null -
+2026-07-08 21:07:43.391 +05:00 [INF] Silence detection parsed 34 silence intervals.
+2026-07-08 21:07:43.457 +05:00 [INF] Calculated 20 song segments.
+2026-07-08 21:07:43.459 +05:00 [INF] Splitting Song 1: 0 - 435.537833 -> Output\Song001.mp3
+2026-07-08 21:07:43.460 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:00:00.000 -t 00:07:15.537 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song001.mp3"
+2026-07-08 21:07:43.584 +05:00 [INF] Completed splitting Song 1 in 125ms
+2026-07-08 21:07:43.586 +05:00 [INF] Splitting Song 2: 438.979708 - 857.744021 -> Output\Song002.mp3
+2026-07-08 21:07:43.586 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:07:18.979 -t 00:06:58.764 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song002.mp3"
+2026-07-08 21:07:43.753 +05:00 [INF] Completed splitting Song 2 in 166ms
+2026-07-08 21:07:43.753 +05:00 [INF] Splitting Song 3: 859.448062 - 1278.494708 -> Output\Song003.mp3
+2026-07-08 21:07:43.753 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:14:19.448 -t 00:06:59.046 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song003.mp3"
+2026-07-08 21:07:43.919 +05:00 [INF] Completed splitting Song 3 in 165ms
+2026-07-08 21:07:43.919 +05:00 [INF] Splitting Song 4: 1281.526167 - 1620.184229 -> Output\Song004.mp3
+2026-07-08 21:07:43.919 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:21:21.526 -t 00:05:38.658 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song004.mp3"
+2026-07-08 21:07:44.101 +05:00 [INF] Completed splitting Song 4 in 181ms
+2026-07-08 21:07:44.101 +05:00 [INF] Splitting Song 5: 1621.762187 - 1966.581521 -> Output\Song005.mp3
+2026-07-08 21:07:44.101 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:27:01.762 -t 00:05:44.819 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song005.mp3"
+2026-07-08 21:07:44.304 +05:00 [INF] Completed splitting Song 5 in 202ms
+2026-07-08 21:07:44.305 +05:00 [INF] Splitting Song 6: 1969.398812 - 2342.762583 -> Output\Song006.mp3
+2026-07-08 21:07:44.305 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:32:49.398 -t 00:06:13.363 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song006.mp3"
+2026-07-08 21:07:44.498 +05:00 [INF] Completed splitting Song 6 in 193ms
+2026-07-08 21:07:44.499 +05:00 [INF] Splitting Song 7: 2344.449854 - 2606.545146 -> Output\Song007.mp3
+2026-07-08 21:07:44.499 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:39:04.449 -t 00:04:22.095 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song007.mp3"
+2026-07-08 21:07:44.673 +05:00 [INF] Completed splitting Song 7 in 174ms
+2026-07-08 21:07:44.674 +05:00 [INF] Splitting Song 8: 2608.982208 - 3121.755917 -> Output\Song008.mp3
+2026-07-08 21:07:44.675 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:43:28.982 -t 00:08:32.773 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song008.mp3"
+2026-07-08 21:07:44.891 +05:00 [INF] Completed splitting Song 8 in 216ms
+2026-07-08 21:07:44.892 +05:00 [INF] Splitting Song 9: 3123.789875 - 3416.737146 -> Output\Song009.mp3
+2026-07-08 21:07:44.892 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:52:03.789 -t 00:04:52.947 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song009.mp3"
+2026-07-08 21:07:45.110 +05:00 [INF] Completed splitting Song 9 in 218ms
+2026-07-08 21:07:45.111 +05:00 [INF] Splitting Song 10: 3419.758771 - 3767.151771 -> Output\Song010.mp3
+2026-07-08 21:07:45.111 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 00:56:59.758 -t 00:05:47.393 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song010.mp3"
+2026-07-08 21:07:45.360 +05:00 [INF] Completed splitting Song 10 in 249ms
+2026-07-08 21:07:45.361 +05:00 [INF] Splitting Song 11: 3769.190875 - 4100.064875 -> Output\Song011.mp3
+2026-07-08 21:07:45.361 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:02:49.190 -t 00:05:30.874 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song011.mp3"
+2026-07-08 21:07:45.590 +05:00 [INF] Completed splitting Song 11 in 229ms
+2026-07-08 21:07:45.591 +05:00 [INF] Splitting Song 12: 4103.591771 - 4465.131208 -> Output\Song012.mp3
+2026-07-08 21:07:45.591 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:08:23.591 -t 00:06:01.539 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song012.mp3"
+2026-07-08 21:07:45.833 +05:00 [INF] Completed splitting Song 12 in 242ms
+2026-07-08 21:07:45.834 +05:00 [INF] Splitting Song 13: 4472.473563 - 4984.983958 -> Output\Song013.mp3
+2026-07-08 21:07:45.834 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:14:32.473 -t 00:08:32.510 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song013.mp3"
+2026-07-08 21:07:46.124 +05:00 [INF] Completed splitting Song 13 in 290ms
+2026-07-08 21:07:46.125 +05:00 [INF] Splitting Song 14: 5021.796854 - 5440.159792 -> Output\Song014.mp3
+2026-07-08 21:07:46.125 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:23:41.796 -t 00:06:58.362 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song014.mp3"
+2026-07-08 21:07:46.430 +05:00 [INF] Completed splitting Song 14 in 304ms
+2026-07-08 21:07:46.430 +05:00 [INF] Splitting Song 15: 5442.156458 - 5819.345875 -> Output\Song015.mp3
+2026-07-08 21:07:46.431 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:30:42.156 -t 00:06:17.189 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song015.mp3"
+2026-07-08 21:07:46.736 +05:00 [INF] Completed splitting Song 15 in 304ms
+2026-07-08 21:07:46.736 +05:00 [INF] Splitting Song 16: 5823.480312 - 6311.134146 -> Output\Song016.mp3
+2026-07-08 21:07:46.736 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:37:03.480 -t 00:08:07.653 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song016.mp3"
+2026-07-08 21:07:47.058 +05:00 [INF] Completed splitting Song 16 in 321ms
+2026-07-08 21:07:47.059 +05:00 [INF] Splitting Song 17: 6313.929458 - 6674.040437 -> Output\Song017.mp3
+2026-07-08 21:07:47.059 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:45:13.929 -t 00:06:00.110 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song017.mp3"
+2026-07-08 21:07:47.387 +05:00 [INF] Completed splitting Song 17 in 328ms
+2026-07-08 21:07:47.388 +05:00 [INF] Splitting Song 18: 6676.107208 - 7122.92725 -> Output\Song018.mp3
+2026-07-08 21:07:47.388 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:51:16.107 -t 00:07:26.820 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song018.mp3"
+2026-07-08 21:07:47.739 +05:00 [INF] Completed splitting Song 18 in 350ms
+2026-07-08 21:07:47.739 +05:00 [INF] Splitting Song 19: 7125.050187 - 7511.818438 -> Output\Song019.mp3
+2026-07-08 21:07:47.739 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 01:58:45.050 -t 00:06:26.768 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song019.mp3"
+2026-07-08 21:07:48.094 +05:00 [INF] Completed splitting Song 19 in 355ms
+2026-07-08 21:07:48.095 +05:00 [INF] Splitting Song 20: 7514.131333 - 7809.526917 -> Output\Song020.mp3
+2026-07-08 21:07:48.095 +05:00 [INF] Executing split command: E:\FFmpeg\bin\ffmpeg.exe -y -ss 02:05:14.131 -t 00:04:55.395 -i "E:\SongSplitter\Input\Album.mp3" -c copy "Output\Song020.mp3"
+2026-07-08 21:07:48.495 +05:00 [INF] Completed splitting Song 20 in 400ms
+2026-07-08 21:07:48.498 +05:00 [INF] Generating metadata files at Output\metadata.json and Output\songs.csv
+2026-07-08 21:07:48.587 +05:00 [INF] Album split successfully finished in "00:00:15.3428073".
